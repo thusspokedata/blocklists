@@ -1,0 +1,11 @@
+!
+! Title: TP-Link / Tapo Cloud Minimal Blocklist
+! Description: Blocks TP-Link cloud telemetry and relay servers (for privacy). Safe for local RTSP or Home Assistant use.
+! Version: 1.0.0
+! Homepage: https://github.com/tuusuario/tplink-blocklist
+! Last modified: 2025-10-16T00:00:00Z
+!
+||n-da.tplinkcloud.com^
+||euw1-relay-dcipc.i.tplinknbu.com^
+||euw1-device-cloudgateway.iot.i.tplinknbu.com^
+||security.iot.i.tplinknbu.com^
